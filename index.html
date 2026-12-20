@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- 사이트 제목(탭 제목·공유 제목)은 app.js 맨 위 SITE_CONFIG.title 에서 바꾸는 것이 기본이며, SEO를 위해 여기도 같이 맞춰 두는 걸 권장합니다. -->
+  <title>오늘의 핫딜</title>
+  <meta name="description" content="오늘의 핫딜을 한곳에서. 쿠팡과 토스쇼핑의 특가를 할인율과 가격 중심으로 딱 정리했어요.">
+  <meta name="theme-color" content="#f2f5fa">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="오늘의 핫딜">
+  <meta property="og:description" content="오늘의 핫딜을 한곳에서. 쿠팡과 토스쇼핑의 특가를 딱 정리했어요.">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232f6bff'/%3E%3Ctext x='32' y='45' font-size='34' font-weight='800' text-anchor='middle' fill='white' font-family='sans-serif'%3E%EB%94%B1%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="맨 위로">
+        <span class="brand-mark" aria-hidden="true">딱</span>
+        <span class="brand-text">
+          <strong class="brand-name" id="brandName">오늘의 핫딜</strong>
+          <span class="brand-tagline" id="brandTagline">돈 아끼는 소비, 딱딜</span>
+        </span>
+      </a>
+      <button class="share-btn" id="shareBtn" type="button" aria-label="이 페이지 공유하기" title="공유하기">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 15V4"></path>
+          <path d="M8 8l4-4 4 4"></path>
+          <path d="M5 12v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"></path>
+        </svg>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="pageTitle">
+        <div class="hero-chips">
+          <span class="chip chip-date" id="dateChip">오늘 기준</span>
+          <span class="chip chip-timer" id="timerChip" hidden>오늘 자정까지 --:--:-- 남음</span>
+        </div>
+        <h1 class="hero-title" id="pageTitle">
+          <span id="headlineMain">오늘의 핫딜</span>
+          <span class="hero-title-accent" id="headlineAccent">특가만 딱 골라봤어요</span>
+        </h1>
+        <div class="hero-desc" id="heroDesc">
+          <p>오늘 올라온 핫딜을 쿠팡·토스쇼핑에서 한곳에 모았어요.</p>
+          <p>가격과 할인율은 각 쇼핑몰 페이지 기준이에요.</p>
+        </div>
+        <p class="hero-stats" id="heroStats" aria-live="polite"></p>
+
+        <!-- 제휴 활동 고지 (쿠팡 파트너스 / 토스쇼핑 쉐어링크) — 문구를 임의로 바꾸지 마세요 -->
+        <div class="disclosure" role="note" aria-label="제휴 활동 고지">
+          <span class="disclosure-icon" aria-hidden="true">i</span>
+          <div class="disclosure-body">
+            <p>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+            <p>이 콘텐츠는 토스쇼핑 쉐어링크 활동의 일환으로, 링크를 통한 구매가 발생하면 일정 수수료를 지급받습니다.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="deals-section" aria-label="핫딜 목록">
+        <div class="deals-toolbar">
+          <h2 class="section-title">핫딜 모음</h2>
+          <div class="filter-tabs" role="tablist" aria-label="쇼핑몰 필터">
+            <button class="filter-tab is-active" type="button" role="tab" data-filter="all" aria-selected="true">전체 <span class="tab-count" data-count="all"></span></button>
+            <button class="filter-tab" type="button" role="tab" data-filter="coupang" aria-selected="false">쿠팡 <span class="tab-count" data-count="coupang"></span></button>
+            <button class="filter-tab" type="button" role="tab" data-filter="toss" aria-selected="false">토스쇼핑 <span class="tab-count" data-count="toss"></span></button>
+          </div>
+        </div>
+
+        <p class="sample-notice" id="sampleNotice" hidden>
+          지금은 화면 확인용 <strong>샘플 상품</strong>만 있어요. <code>deals.json</code>에 실제 상품을 넣으면 바로 바뀝니다.
+        </p>
+
+        <div class="deals-grid" id="dealsGrid" aria-live="polite"></div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <p class="state-title">아직 이 쇼핑몰의 핫딜이 없어요.</p>
+          <p class="state-desc">다른 탭을 눌러 오늘의 핫딜을 확인해 보세요.</p>
+          <button class="state-btn" id="emptyResetBtn" type="button">전체 핫딜 보기</button>
+        </div>
+
+        <div class="error-state" id="errorState" hidden>
+          <p class="state-title">핫딜 목록을 불러오지 못했어요.</p>
+          <p class="state-desc"><code>deals.json</code> 파일이 같은 폴더에 있는지 확인한 뒤 다시 시도해 주세요.</p>
+          <button class="state-btn" id="retryBtn" type="button">다시 불러오기</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>가격·재고·배송 조건은 시점에 따라 달라질 수 있어요. 표시된 가격은 각 쇼핑몰 페이지 기준입니다.</p>
+      <p>상품 이미지는 쇼핑몰이 제공한 이미지를 자르거나 편집하지 않고 비율 그대로 보여줍니다.</p>
+      <p class="footer-disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 이 콘텐츠는 토스쇼핑 쉐어링크 활동의 일환으로, 링크를 통한 구매가 발생하면 일정 수수료를 지급받습니다.</p>
+      <p class="footer-copy">© <span id="year">2026</span> 오늘의 핫딜</p>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

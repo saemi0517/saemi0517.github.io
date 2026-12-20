@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="무선 블루투스 이어폰 샘플 일러스트">
+  <defs>
+    <linearGradient id="case" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dce7f5"/>
+    </linearGradient>
+    <linearGradient id="bud" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#cbd9ec"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7f95b3" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#7f95b3" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="400" cy="498" rx="270" ry="40" fill="url(#shadow)"/>
+
+  <!-- 충전 케이스 -->
+  <rect x="276" y="212" width="248" height="262" rx="62" fill="url(#case)" stroke="#c3d2e6" stroke-width="5"/>
+  <path d="M284 306 Q400 340 516 306" fill="none" stroke="#c3d2e6" stroke-width="5" stroke-linecap="round"/>
+  <rect x="348" y="258" width="104" height="14" rx="7" fill="#e1ebf7"/>
+  <circle cx="400" cy="394" r="11" fill="#9db1cc"/>
+
+  <!-- 왼쪽 이어폰 -->
+  <g transform="rotate(-18 186 322)">
+    <rect x="166" y="340" width="40" height="124" rx="20" fill="url(#bud)" stroke="#c3d2e6" stroke-width="5"/>
+    <ellipse cx="186" cy="306" rx="62" ry="68" fill="url(#bud)" stroke="#c3d2e6" stroke-width="5"/>
+    <circle cx="186" cy="302" r="18" fill="#33415c"/>
+    <circle cx="186" cy="302" r="8" fill="#61728f"/>
+  </g>
+
+  <!-- 오른쪽 이어폰 -->
+  <g transform="rotate(18 614 322)">
+    <rect x="594" y="340" width="40" height="124" rx="20" fill="url(#bud)" stroke="#c3d2e6" stroke-width="5"/>
+    <ellipse cx="614" cy="306" rx="62" ry="68" fill="url(#bud)" stroke="#c3d2e6" stroke-width="5"/>
+    <circle cx="614" cy="302" r="18" fill="#33415c"/>
+    <circle cx="614" cy="302" r="8" fill="#61728f"/>
+  </g>
+</svg>

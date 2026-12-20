@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="스테인리스 텀블러 샘플 일러스트">
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9d9ec"/>
+      <stop offset="0.28" stop-color="#f4f9ff"/>
+      <stop offset="0.62" stop-color="#dbe7f5"/>
+      <stop offset="1" stop-color="#aec3dd"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b4b66"/>
+      <stop offset="1" stop-color="#1c2638"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="0.55" stop-color="#4f8dff"/>
+      <stop offset="1" stop-color="#1f56d6"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7f95b3" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#7f95b3" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="bodyClip">
+      <path d="M296 176 L322 520 Q325 548 352 548 L448 548 Q475 548 478 520 L504 176 Z"/>
+    </clipPath>
+  </defs>
+
+  <ellipse cx="400" cy="546" rx="220" ry="34" fill="url(#shadow)"/>
+
+  <!-- 손잡이 고리 -->
+  <path d="M470 96 Q540 90 540 56 Q540 30 510 34" fill="none" stroke="#2a374e" stroke-width="12" stroke-linecap="round"/>
+
+  <!-- 뚜껑 -->
+  <rect x="292" y="86" width="216" height="86" rx="34" fill="url(#lid)"/>
+  <rect x="318" y="72" width="164" height="34" rx="17" fill="url(#lid)"/>
+  <rect x="356" y="64" width="88" height="18" rx="9" fill="#54647f"/>
+
+  <!-- 바디 -->
+  <path d="M296 176 L322 520 Q325 548 352 548 L448 548 Q475 548 478 520 L504 176 Z" fill="url(#steel)" stroke="#a9bfd9" stroke-width="5"/>
+
+  <!-- 컬러 밴드 -->
+  <g clip-path="url(#bodyClip)">
+    <rect x="286" y="318" width="228" height="104" fill="url(#band)"/>
+    <rect x="286" y="318" width="228" height="104" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="5"/>
+    <rect x="356" y="348" width="88" height="14" rx="7" fill="rgba(255,255,255,.78)"/>
+    <rect x="374" y="376" width="52" height="10" rx="5" fill="rgba(255,255,255,.5)"/>
+  </g>
+
+  <!-- 하이라이트 -->
+  <rect x="340" y="190" width="16" height="300" rx="8" fill="rgba(255,255,255,.7)"/>
+  <rect x="362" y="190" width="7" height="260" rx="3.5" fill="rgba(255,255,255,.45)"/>
+</svg>
