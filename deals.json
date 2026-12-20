@@ -2,6 +2,23 @@
   "updatedAt": "2026-12-20",
   "deals": [
     {
+      "id": "coupang-1195586864",
+      "source": "coupang",
+      "isSample": false,
+      "updatedAt": "2026-12-20",
+      "category": "식품",
+      "title": "신라면 큰사발면 114g, 15개",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/02646e1a-b533-4bc3-b913-0dd27247da876470019418707594961.png",
+      "imageAlt": "농심 신라면 큰사발면 114g 15개 묶음",
+      "price": 14620,
+      "originalPrice": 17410,
+      "discount": 16,
+      "rating": 5.0,
+      "reviews": 57794,
+      "note": "로켓새벽 무료배송 · 100g당 855원 · 2,790원 쿠폰할인 적용가",
+      "url": "https://link.coupang.com/a/jDtOWasJFc"
+    },
+    {
       "id": "coupang-1156685943",
       "source": "coupang",
       "isSample": false,
