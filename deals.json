@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-24",
   "deals": [
+    {
+      "id": "toss-2655826087",
+      "source": "toss",
+      "isSample": false,
+      "updatedAt": "2026-12-24",
+      "category": "식품",
+      "title": "애슐리 그릴드 바비큐 폭립, 500g, 1개",
+      "image": "https://shopping.toss.im/live/temp/2026-09-02/7036f892-7ccd-4ea8-ba20-1bc333f453df.jpeg",
+      "imageAlt": "애슐리 그릴드 바비큐 폭립 500g 1개 포장",
+      "price": 8340,
+      "originalPrice": 14900,
+      "discount": 44,
+      "rating": 4.9,
+      "reviews": 38,
+      "note": "기본 할인 13,900원 · 30일 내 최저가 · 100g당 1,668원 · 무료배송 · 양념·가공육 24위 · 단순변심 무료반품 · 12/26(토) 도착예정",
+      "url": "https://toss.shopping/_m/RCsG9isp"
+    },
     {
       "id": "coupang-9673927680",
       "source": "coupang",
